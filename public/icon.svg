@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="48" y1="32" x2="464" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A8A" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#090D16" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="160" y1="90" x2="352" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A" />
+      <stop offset="50%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+    <linearGradient id="pageLeft" x1="112" y1="220" x2="256" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#E2E8F0" />
+    </linearGradient>
+    <linearGradient id="pageRight" x1="256" y1="220" x2="400" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#CBD5E1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Rounded Crest -->
+  <rect x="16" y="16" width="480" height="480" rx="116" fill="url(#bgGrad)" />
+  <rect x="28" y="28" width="456" height="456" rx="104" stroke="url(#goldGrad)" stroke-opacity="0.32" stroke-width="4" />
+
+  <!-- Subtle Geometric Knowledge Halo -->
+  <circle cx="256" cy="212" r="136" stroke="#3B82F6" stroke-opacity="0.22" stroke-width="2.5" stroke-dasharray="10 10" />
+
+  <!-- Open Book Base (Gold Binding) -->
+  <path
+    d="M96 244C96 229.641 107.641 218 122 218H232C245.255 218 256 228.745 256 242V396C240 381 212 372 178 372H122C107.641 372 96 360.359 96 346V244Z"
+    fill="url(#goldGrad)"
+    fill-opacity="0.92"
+  />
+  <path
+    d="M416 244C416 229.641 404.359 218 390 218H280C266.745 218 256 228.745 256 242V396C272 381 300 372 334 372H390C404.359 372 416 360.359 416 346V244Z"
+    fill="url(#goldGrad)"
+    fill-opacity="0.92"
+  />
+
+  <!-- Crisp Open Pages -->
+  <path
+    d="M116 232C116 222.059 124.059 214 134 214H224C241.673 214 256 228.327 256 246V376C239 361 213 352 182 352H134C124.059 352 116 343.941 116 334V232Z"
+    fill="url(#pageLeft)"
+  />
+  <path
+    d="M396 232C396 222.059 387.941 214 378 214H288C270.327 214 256 228.327 256 246V376C273 361 299 352 330 352H378C387.941 352 396 343.941 396 334V232Z"
+    fill="url(#pageRight)"
+  />
+
+  <!-- Center Spine Accent -->
+  <path d="M256 244V388" stroke="#1E3A8A" stroke-width="5" stroke-linecap="round" />
+
+  <!-- Subtle Page Lines (Arabic Calligraphy & Math Precision) -->
+  <path d="M148 256H214M148 286H214M148 316H194" stroke="#94A3B8" stroke-width="7" stroke-linecap="round" />
+  <path d="M298 256H364M314 286H364M298 316H348" stroke="#2563EB" stroke-opacity="0.45" stroke-width="7" stroke-linecap="round" />
+
+  <!-- Ascending Fountain Pen Nib + Guiding Star -->
+  <path
+    d="M256 92L304 176L274 222H238L208 176L256 92Z"
+    fill="url(#goldGrad)"
+    stroke="#FFFFFF"
+    stroke-width="5"
+    stroke-linejoin="round"
+  />
+  <path d="M256 98V166" stroke="#0F172A" stroke-width="5" stroke-linecap="round" />
+  <circle cx="256" cy="174" r="10" fill="#0F172A" />
+
+  <!-- North Star Accent -->
+  <path
+    d="M372 104L380 124L400 132L380 140L372 160L364 140L344 132L364 124L372 104Z"
+    fill="#FBBF24"
+  />
+  <circle cx="144" cy="134" r="9" fill="#60A5FA" />
+</svg>
